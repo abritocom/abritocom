@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  🎓 <strong>1st Year Artificial Intelligence Student at UVigo</strong> | 💡 Passionate about AI and programming <br>
+  🎓 <strong>2 Year Artificial Intelligence Student at UVigo</strong> | 💡 Passionate about AI and programming <br>
   ⚡ Creating cool things with Python and exploring the digital future
 </p>
 
